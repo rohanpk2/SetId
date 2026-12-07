@@ -4,6 +4,8 @@ Split, prove, settle. Shared expenses without the group-chat math: scan a receip
 
 **Live demo:** https://setld-chi.vercel.app/
 
+![SettlD](docs/screenshot.png)
+
 ## What it does
 
 - Receipt scanning: snap a photo, get an itemized bill (Groq vision models)
